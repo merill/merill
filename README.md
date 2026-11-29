@@ -63,10 +63,10 @@ These tools are free, ad-free and have no investors behind them. If they save yo
 ### ✍️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Whoever owns your Cloudflare login owns your domain. Lock it down with Entra ID](https://merill.net/2026/11/lock-down-cloudflare-with-entra-pim/)
 - [Microsoft Entra agent users can join your dynamic groups. Here is what to check](https://merill.net/2026/08/entra-agent-users-dynamic-groups/)
 - [Graph X-Ray 1.1.10: Firefox support, better PowerShell generation, and a sharper DevTools experience](https://merill.net/2026/05/graph-x-ray-1-1-10-firefox-powershell/)
 - [Uninstall-Graph PowerShell](https://merill.net/2025/05/uninstall-graph-powershell/)
-- [How I create the Entra.Chat podcast](https://merill.net/2025/04/how-i-create-the-entra-chat-podcast/)
 <!-- BLOG-POST-LIST:END -->
 
 [All posts →](https://merill.net/blog/)
